@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles for the app */
+:root {
+  --app-bg-start: #f4f0fa;
+  --app-bg-end: #faeef8;
+  --app-text: #2f2a40;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, var(--app-bg-start), var(--app-bg-end));
+  color: var(--app-text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* High contrast mode */
+.high-contrast {
+  --app-bg-start: #000000;
+  --app-bg-end: #000000;
+  --app-text: #ffffff;
+}
+
+.high-contrast button {
+  border: 2px solid #ffffff;
+}
+
+/* Soft scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
